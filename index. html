@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AccessAble helps everyone discover accessible places and build an inclusive community.">
+    <title>AccessAble | Accessibility for Everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head><body><header class="navbar">
+    <a href="#" class="logo">♿ Access<span>Able</span></a><nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#places">Places</a>
+    <a href="#about">About</a>
+</nav>
+
+<a href="#features" class="nav-btn">Explore Now →</a>
+
+</header><main><section class="hero" id="home"><div class="hero-content">
+    <span class="badge">✦ Building an Inclusive World</span>
+
+    <h1>
+        Accessibility is not a privilege.
+        <span>It's a right.</span>
+    </h1>
+
+    <p>
+        Discover accessible places, connect with supportive communities,
+        and make everyday journeys easier for everyone.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#places" class="primary-btn">Explore Places →</a>
+        <a href="#features" class="secondary-btn">Learn More</a>
+    </div>
+
+    <div class="hero-note">
+        ♡ Designed for everyone. Built for inclusion.
+    </div>
+</div>
+
+<div class="hero-visual">
+    <div class="visual-card">
+        <div class="visual-icon">♿</div>
+        <h2>Everyone Belongs.</h2>
+        <p>Creating equal opportunities and accessible experiences.</p>
+        <div class="visual-tags">
+            <span>Inclusive</span>
+            <span>Accessible</span>
+            <span>Supportive</span>
+        </div>
+    </div>
+
+    <div class="floating-card">💜 Accessibility Matters</div>
+</div>
+
+</section><section class="features" id="features"><div class="section-heading">
+    <span>WHAT WE OFFER</span>
+    <h2>Making Life More Accessible</h2>
+    <p>Simple tools to help people live with greater independence.</p>
+</div>
+
+<div class="feature-grid">
+
+    <article class="feature-card">
+        <div class="feature-icon purple">📍</div>
+        <h3>Find Accessible Places</h3>
+        <p>Discover hospitals, colleges and public places with accessibility information.</p>
+        <a href="#places">Explore →</a>
+    </article>
+
+    <article class="feature-card">
+        <div class="feature-icon green">🗺️</div>
+        <h3>Accessibility Map</h3>
+        <p>Explore locations and learn about their available accessibility facilities.</p>
+        <a href="#places">Explore →</a>
+    </article>
+
+    <article class="feature-card">
+        <div class="feature-icon orange">🤝</div>
+        <h3>Request Assistance</h3>
+        <p>Connect with support services when you need assistance.</p>
+        <a href="#assistance">Get Support →</a>
+    </article>
+
+    <article class="feature-card">
+        <div class="feature-icon pink">📢</div>
+        <h3>Report Accessibility Issues</h3>
+        <p>Help identify accessibility barriers and encourage improvements.</p>
+        <a href="#report">Report Now →</a>
+    </article>
+
+</div>
+
+</section><section class="places" id="places">
+    <div class="section-heading">
+        <span>DISCOVER</span>
+        <h2>Find Places That Welcome Everyone</h2>
+        <p>Explore places and check their accessibility information.</p>
+    </div><div class="search-box">
+    <input type="search" id="placeSearch"
+    placeholder="Search hospitals, colleges, public places...">
+    <button onclick="searchPlaces()">Search</button>
+</div>
+
+<div class="place-grid" id="placeResults">
+    <div class="place-card">
+        <div class="place-emoji">🏥</div>
+        <h3>Hospitals</h3>
+        <p>Explore healthcare accessibility information.</p>
+    </div>
+
+    <div class="place-card">
+        <div class="place-emoji">🏫</div>
+        <h3>Educational Institutions</h3>
+        <p>Discover inclusive learning environments.</p>
+    </div>
+
+    <div class="place-card">
+        <div class="place-emoji">🏢</div>
+        <h3>Public Places</h3>
+        <p>Find accessibility information about public spaces.</p>
+    </div>
+</div>
+
+</section><section class="support-section" id="assistance">
+    <h2>Everyone Deserves a Helping Hand.</h2>
+    <p>Accessibility begins with understanding, support and action.</p>
+    <a href="#report" class="primary-btn">Get Started →</a>
+</section><section class="report-section" id="report">
+    <div class="section-heading">
+        <span>MAKE A DIFFERENCE</span>
+        <h2>Help Us Improve Accessibility</h2>
+        <p>Share an accessibility issue so it can be reviewed.</p>
+    </div><form id="reportForm">
+    <input type="text" id="reportName" placeholder="Your name" required>
+    <input type="text" id="reportLocation" placeholder="Location" required>
+    <textarea id="reportMessage" placeholder="Describe the accessibility issue..." required></textarea>
+    <button type="submit" class="primary-btn">Submit Report →</button>
+    <p id="reportStatus" role="status"></p>
+</form>
+
+</section><section class="about-section" id="about">
+    <h2>A World Without Barriers.</h2>
+    <p>
+        AccessAble is a project dedicated to promoting accessibility,
+        independence and inclusion for everyone.
+    </p>
+</section></main><footer>
+    <a href="#" class="logo">♿ Access<span>Able</span></a>
+    <p>© 2026 AccessAble. Accessibility for Everyone.</p>
+    <p>Built with inclusion 💜</p>
+</footer><script src="script.js"></script></body>
+</html>
